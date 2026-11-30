@@ -1,0 +1,61 @@
+question,tier,domain
+How did you build and scale a team?,T1,Management
+How do you develop talent on your team?,T1,Management
+How do you build trust with a new team?,T1,Management
+How do you handle tension between risk and business teams?,T1,Conflict & influence
+What's an example of a strategy that didn't work?,T1,Self & philosophy
+What's your biggest weakness?,T1,Self & philosophy
+Why are you leaving your current employer?,T1,Self & philosophy
+"Have you ever been faced with a situation where you were unable to prevent or mitigate a fraud incident? If so, how did you handle it?",T1,高压与疑难场景
+How do you prioritize and manage multiple fraud cases or competing demands simultaneously?,T1,高压与疑难场景
+How do you contribute to a positive and inclusive work culture?,T1,团队与内控风险
+What do you feel is the most important aspect of heading up fraud operations?,T1,岗位理解与自我定位
+How have you successfully managed a team in the past?,T1,团队建设与高压表现
+What motivates you to stay up-to-date on the latest fraud trends and technologies?,T1,团队建设与高压表现
+Can you describe a specific instance where you identified a fraudulent transaction and the steps you took to resolve it?,T1,数字叙事与场景题
+Describe a time when you had to present a complex fraud case to senior management.,T1,合规场景与向上汇报
+Can you describe a situation where you had to make a difficult decision regarding a crypto-related risk with limited information?,T1,自我定位与转型叙事
+How do you ensure that AML compliance does not hinder business operations?，而不是在业务后面设卡）,T1,AML 与合规负责人行为题
+What would you do if a superior asked you to ignore a suspicious transaction?,T1,AML 与合规负责人行为题
+Explain a situation where you had to make a quick decision to avoid potential fraud. What was your thought process?,T1,高压疑难与决策经验
+How do you ensure that adequate resources are allocated to the financial crime prevention function within an organization?,T1,合规资源与 AML / CTF 落地
+How do you design a fraud defense architecture?,T2,Architecture & decisioning
+What were your fraud control metrics at your current employer?,T2,ROI & proof
+How do you detect mule accounts on a crypto exchange?,T2,Crypto-specific
+What strategies do you use to detect and prevent account takeover fraud?＋改密与提现双闸）,T2,支付欺诈与卡组织体系
+请设计一套反欺诈系统（考察点：注册 / 登录 / 交易 分场景选型，不要「一把梭」）。注：原文为设计题，标准打法 = 冷启动靠关系+设备指纹图聚类，交易靠时序+滑窗统计。,T2,风控体系设计（中文面经）
+How would you design a fraud prevention strategy for a new fintech company?,T2,体系成熟度与战略对齐
+What do you consider to be the most important factors to consider when trying to prevent fraud?,T2,调查、取证与部门协作
+How would you decide whether to clear or escalate an alert?,T2,加密合规与链上风险
+What security measures would you recommend to protect a company's crypto assets?,T2,加密资产风险（非欺诈线，两分钟级）
+What is Customer Due Diligence (CDD)?,T2,AML 与金融犯罪合规体系
+What would you do if your manager disagrees with your suspicion on a case?,T2,AML 与金融犯罪合规体系
+You detect a coordinated fraud ring operating across multiple accounts. How would you identify linked entities and contain the threat?,T2,运营场景压测 / 情景决策题
+"If you had to reduce fraud losses by 30% in 90 days, what levers would you pull first, and how would you measure progress?再补覆盖缺口，收尾给周度三线指标：拦截率 / 漏报 / 误伤）",T2,运营场景压测 / 情景决策题
+"How would you approach selecting third-party vendors for KYC, AML, and payments?",T2,第三方与供应商风险
+What is your process for developing and updating compliance policies and procedures?→ 起草 → 业务会签 → 培训 → 定期复核）,T2,合规体系落地与合规负责人行为
+Could you explain your approach to conducting a risk and control self-assessment (RCSA)?）,T2,ERM 与风险治理补强
+"You have to make a decision between two risk management strategies. One is proven to be effective but costly, while the other is less expensive but has not been tested before. How would you approach this decision?",T2,风险决策与策略权衡
+"How do you leverage AI tools in your own analysis process, and what challenges do you foresee in integrating them with traditional methods?",T2,AI 工具与分析流程
+"A long-standing customer, who usually keeps a balance of $2,000, suddenly deposits a check for $100,000 and immediately asks to wire the funds to a crypto exchange. What are your red flags?",T2,KYC 核身、脆弱客户与异常突变
+线上赌博怎么风控？、交易（小额高频充值、夜间集中、整额与固定倍数、同设备多账户轮换）、资金（出金集中到少数账户、与赌博平台地址或社群关联）；处置按可举证程度分档（拦截 / 限额 / 延迟结算 / 关户与报送）；收尾讲政策口径先由合规定，风控负责把它变成可执行规则与证据链，别答「见关键词就封」）,T2,商户侧风控与行业类目识别
+How do you use p-values in fraud analysis?,T3,Statistics
+How do you handle imbalanced streaming data in real-time fraud detection?,T3,Model ops & monitoring
+How do whistleblowing programs contribute to identifying and preventing fraud?,T3,欺诈类型与内控术语（补充）
+How do you handle unmixed coins originating from a privacy mixer?,T3,加密监管与链上取证术语
+How do you incorporate digital forensics into your fraud investigations?,T3,IC 调查实务与合规术语补强
+What is the significance of the FATF grey and black lists?,T3,AML 与调查实务术语补强（二）
+What is tipping off?,T3,交易监控与 AML 报送术语
+"What are the AML risks associated with stablecoins, and how would you mitigate them?，别答成「稳定币波动小所以风险低」）",T3,制裁规避与加密监控术语
+Why do common names create such difficulty?,T3,负面新闻筛查（adverse media）实务
+A corporate customer's former CEO was convicted of bribery. The CEO left three years before the conduct. Your assessment?,T3,负面新闻筛查（adverse media）实务
+How would you tune PEP screening?,T3,PEP 程序与判断
+What are sectoral sanctions?，非全面冻结；收尾讲「按领域读限制内容」）,T3,制裁程序与规避补强
+What do you do when there is not enough data to discount a hit?,T3,制裁程序与规避补强
+What goes into a sanctions risk assessment?,T3,制裁程序与规避补强
+An applicant's stated occupation is inconsistent with their apparent age. How do you handle it?,T3,KYC 开户场景与文档核验
+What is a protector and why does it matter?,T3,复杂股权与信托结构校验
+How do you handle a request for information from law enforcement?,T3,AML 调查与监控运营场景
+"What is ""business email compromise"" (BEC)?+ 供应商书面确认，收尾讲对公付款复核流程）",T3,支付与网络欺诈类型补强
+"You discover that a corporate customer is in financial difficulty or has adverse financial information. How do you handle the review, and when do you escalate?与来源等级，再判断是否触及三条线 —— 资金来源还可靠吗、风险档是否重评、是否触发报送；收尾讲升级判据用「可辩护的事实 + 时限」，别等确认暴雷才动）",T3,企业客户开源核验与财务困境
+"A law firm manages accounts ""on behalf"" of multiple underlying clients. What KYC steps are required on the underlying clients?—— 库内此前只有「代理开户」（亲属代办）与「授权签字人」，无「一个账户背后是多家最终客户」的 omnibus 结构；与库内「代持股东 / 董事」区分：那是股权层，这是资金层。答法＝先判账户性质（自有账户 vs 客户资金信托账户）→ 客户资金账户必须能穿透到 underlying clients（至少高风险与超阈值那部分），靠「中介出具客户清单 + 抽样核验 + 大额逐笔申报」三层，而不是要求它交出全部客户（法律上常不允许）→ 再定中介本身的准入（是否受监管、有无反洗钱义务、历史处罚）；收尾讲「看不见最终客户的部分，用限额和抽样换可见性」，别答「律师有职业保密义务所以不查」）",T3,客户类型专项 KYC（慈善 / MSB / 平台 / 专业中介）
