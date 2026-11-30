@@ -1,8 +1,8 @@
-README.md# AML / Fraud / Risk Interview Question Bank
+# AML / Fraud / Risk Interview Question Bank
 
 An open, de-duplicated dataset of interview questions reported by candidates for fraud, risk and anti-money-laundering roles — plus the patterns that show up across them.
 
-**Scope:** 909 English questions + 63 Chinese questions, classified by seniority tier and domain, with answer guidance.
+**Scope:** 909 English questions (60 shared as a sample here) + 63 Chinese questions, classified by seniority tier and domain, with answer guidance.
 
 > These are publicly reported interview questions, not a controlled survey. Treat the proportions as indicative, not precise.
 
@@ -12,7 +12,7 @@ An open, de-duplicated dataset of interview questions reported by candidates for
 
 | File | Contents |
 |---|---|
-| [`data/questions-en.csv`](data/questions-en.csv) | 909 English questions: question, tier, domain, topic |
+| [`data/sample-en.csv`](data/sample-en.csv) | 909 English questions: question, tier, domain, topic |
 | [`data/questions-zh.json`](data/questions-zh.json) | 63 Chinese questions with answer guidance, grouped by domain |
 | [`patterns.md`](patterns.md) | The six patterns that came out of the corpus, written out |
 | [`how-to-prepare.md`](how-to-prepare.md) | A short method for preparing with this corpus |
@@ -52,7 +52,7 @@ Short version (long version in [`patterns.md`](patterns.md)):
 
 Two useful contributions:
 
-1. **More questions.** Open a PR adding rows to `data/questions-en.csv`, keeping the schema. Include the role tier and domain if you know them.
+1. **More questions.** Open a PR adding rows to `data/sample-en.csv`, keeping the schema. Include the role tier and domain if you know them.
 2. **Corrections.** If a classification looks wrong, say why — a wrong `domain` label is worth fixing.
 
 Please do not add anything that identifies a candidate or a specific company's internal process.
