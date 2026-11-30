@@ -57,10 +57,13 @@ Two useful contributions:
 
 Please do not add anything that identifies a candidate or a specific company's internal process.
 
-## Related
+## Related pages
 
-- Browsable version with model answers: <https://fraud-interview-bank.pages.dev>
-- The longer analysis: <https://fraud-interview-bank.pages.dev/909-analysis>
+- Browsable question bank, filtered by tier and domain: <https://fraud-interview-bank.pages.dev>
+- The longer analysis (six patterns, written out): <https://fraud-interview-bank.pages.dev/909-analysis>
+- Free 20-question sample, no signup: <https://fraud-interview-bank.pages.dev/aml-practice-questions-free>
+- 10 AML investigation case simulations: <https://fraud-interview-bank.pages.dev/aml-case-lab>
+- 中文版（反洗钱 / KYC / 风控面试 65 题）: <https://fraud-interview-bank.pages.dev/zh/interview-handbook>
 
 ## License
 
