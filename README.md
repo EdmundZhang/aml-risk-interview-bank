@@ -19,7 +19,7 @@ An open, de-duplicated dataset of interview questions reported by candidates for
 
 ## Schema
 
-`questions-en.csv` columns:
+`sample-en.csv` columns:
 
 | Column | Meaning |
 |---|---|
